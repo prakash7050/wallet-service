@@ -1,0 +1,5 @@
+databaseChangeLog:
+  - include:
+      file: 001-wallet.yaml
+  - include:
+      file: 002-wallet-operation.yaml

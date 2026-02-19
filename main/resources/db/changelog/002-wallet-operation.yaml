@@ -1,0 +1,25 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002
+      author: jyoti
+      changes:
+        - createTable:
+            tableName: wallet_operation
+            columns:
+              - column:
+                  name: id
+                  type: uuid
+              - column:
+                  name: wallet_id
+                  type: uuid
+              - column:
+                  name: request_id
+                  type: uuid
+                  constraints:
+                    unique: true
+              - column:
+                  name: amount
+                  type: bigint
+              - column:
+                  name: operation_type
+                  type: varchar(20)
